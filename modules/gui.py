@@ -718,9 +718,9 @@ class BalgresApp:
                 num_cajas=num_cajas,
                 seleccionadora=selec,
                 turno=turno,
-                empaletador=self.empaletador_var.get().strip(),     # Tomar del campo
-                supervisor=self.supervisor_var.get().strip(),       # Tomar del campo
-                observaciones=self.obs_var.get().strip(),           # Tomar del campo
+                empaletador="",
+                supervisor="",
+                observaciones="",
                 codigo_producto=codigo_producto
             )
             
