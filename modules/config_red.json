@@ -1,0 +1,7 @@
+{
+    "servidor_base": "\\\\192.0.0.3\\Sistemas\\SeleccionEtiquetas",
+    "sincronizar_auto": true,
+    "carpeta_logs": "logs",
+    "carpeta_reportes": "reportes",
+    "carpeta_backups": "backups"
+}

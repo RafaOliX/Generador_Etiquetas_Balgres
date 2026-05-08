@@ -1,0 +1,68 @@
+2026-04-20 11:46:35,967 - INFO - setup_logging:193 - ============================================================
+2026-04-20 11:46:35,968 - INFO - setup_logging:194 - SISTEMA BALGRES INICIADO
+2026-04-20 11:46:35,969 - INFO - setup_logging:195 - Directorio base: C:\Users\RafaelO\papeletas_seleccion\modules
+2026-04-20 11:46:35,969 - INFO - setup_logging:196 - Base de datos local: C:\Users\RafaelO\papeletas_seleccion\modules\data\produccion_balgres.db
+2026-04-20 11:46:39,392 - INFO - setup_logging:193 - ============================================================
+2026-04-20 11:46:39,392 - INFO - setup_logging:194 - SISTEMA BALGRES INICIADO
+2026-04-20 11:46:39,393 - INFO - setup_logging:195 - Directorio base: C:\Users\RafaelO\papeletas_seleccion\modules
+2026-04-20 11:46:39,393 - INFO - setup_logging:196 - Base de datos local: C:\Users\RafaelO\papeletas_seleccion\modules\data\produccion_balgres.db
+2026-04-20 12:18:39,128 - INFO - setup_logging:118 - ============================================================
+2026-04-20 12:18:39,129 - INFO - setup_logging:119 - SISTEMA BALGRES INICIADO
+2026-04-20 12:18:39,136 - INFO - setup_logging:120 - Base de datos: \\192.0.0.3\Sistemas\SeleccionEtiquetas\produccion_balgres.db
+2026-04-20 12:21:32,013 - INFO - setup_logging:118 - ============================================================
+2026-04-20 12:21:32,014 - INFO - setup_logging:119 - SISTEMA BALGRES INICIADO
+2026-04-20 12:21:32,019 - INFO - setup_logging:120 - Base de datos: \\192.0.0.3\Sistemas\SeleccionEtiquetas\produccion_balgres.db
+2026-04-20 12:23:40,125 - INFO - setup_logging:118 - ============================================================
+2026-04-20 12:23:40,125 - INFO - setup_logging:119 - SISTEMA BALGRES INICIADO
+2026-04-20 12:23:40,130 - INFO - setup_logging:120 - Base de datos: \\192.0.0.3\Sistemas\SeleccionEtiquetas\produccion_balgres.db
+2026-04-20 12:27:14,052 - INFO - setup_logging:118 - ============================================================
+2026-04-20 12:27:14,052 - INFO - setup_logging:119 - SISTEMA BALGRES INICIADO
+2026-04-20 12:27:14,057 - INFO - setup_logging:120 - Base de datos: \\192.0.0.3\Sistemas\SeleccionEtiquetas\produccion_balgres.db
+2026-04-20 12:28:41,120 - INFO - setup_logging:118 - ============================================================
+2026-04-20 12:28:41,120 - INFO - setup_logging:119 - SISTEMA BALGRES INICIADO
+2026-04-20 12:28:41,125 - INFO - setup_logging:120 - Base de datos: \\192.0.0.3\Sistemas\SeleccionEtiquetas\produccion_balgres.db
+2026-04-20 13:52:01,963 - INFO - setup_logging:115 - ============================================================
+2026-04-20 13:52:01,964 - INFO - setup_logging:116 - SISTEMA BALGRES INICIADO
+2026-04-20 13:52:01,965 - INFO - setup_logging:117 - Base de datos: C:\Users\RafaelO\papeletas_seleccion\modules\data\produccion_balgres.db
+2026-04-20 13:52:36,139 - INFO - setup_logging:115 - ============================================================
+2026-04-20 13:52:36,140 - INFO - setup_logging:116 - SISTEMA BALGRES INICIADO
+2026-04-20 13:52:36,140 - INFO - setup_logging:117 - Base de datos: C:\Users\RafaelO\papeletas_seleccion\modules\data\produccion_balgres.db
+2026-04-20 13:53:13,754 - INFO - setup_logging:115 - ============================================================
+2026-04-20 13:53:13,755 - INFO - setup_logging:116 - SISTEMA BALGRES INICIADO
+2026-04-20 13:53:13,756 - INFO - setup_logging:117 - Base de datos: C:\Users\RafaelO\papeletas_seleccion\modules\data\produccion_balgres.db
+2026-04-20 13:54:48,648 - INFO - setup_logging:115 - ============================================================
+2026-04-20 13:54:48,648 - INFO - setup_logging:116 - SISTEMA BALGRES INICIADO
+2026-04-20 13:54:48,649 - INFO - setup_logging:117 - Base de datos: C:\Users\RafaelO\papeletas_seleccion\modules\data\produccion_balgres.db
+2026-04-20 13:58:17,710 - INFO - setup_logging:115 - ============================================================
+2026-04-20 13:58:17,711 - INFO - setup_logging:116 - SISTEMA BALGRES INICIADO
+2026-04-20 13:58:17,716 - INFO - setup_logging:117 - Base de datos: C:\Users\RafaelO\papeletas_seleccion\modules\data\produccion_balgres.db
+2026-04-20 13:59:21,660 - INFO - setup_logging:115 - ============================================================
+2026-04-20 13:59:21,660 - INFO - setup_logging:116 - SISTEMA BALGRES INICIADO
+2026-04-20 13:59:21,663 - INFO - setup_logging:117 - Base de datos: C:\Users\RafaelO\papeletas_seleccion\modules\data\produccion_balgres.db
+2026-04-20 14:01:14,278 - INFO - setup_logging:115 - ============================================================
+2026-04-20 14:01:14,279 - INFO - setup_logging:116 - SISTEMA BALGRES INICIADO
+2026-04-20 14:01:14,280 - INFO - setup_logging:117 - Base de datos: C:\Users\RafaelO\papeletas_seleccion\modules\data\produccion_balgres.db
+2026-04-20 14:04:55,529 - INFO - setup_logging:115 - ============================================================
+2026-04-20 14:04:55,529 - INFO - setup_logging:116 - SISTEMA BALGRES INICIADO
+2026-04-20 14:04:55,531 - INFO - setup_logging:117 - Base de datos: C:\Users\RafaelO\papeletas_seleccion\modules\data\produccion_balgres.db
+2026-04-20 14:11:55,098 - INFO - setup_logging:115 - ============================================================
+2026-04-20 14:11:55,099 - INFO - setup_logging:116 - SISTEMA BALGRES INICIADO
+2026-04-20 14:11:55,099 - INFO - setup_logging:117 - Base de datos: C:\Users\RafaelO\papeletas_seleccion\modules\data\produccion_balgres.db
+2026-04-20 14:15:36,593 - INFO - setup_logging:115 - ============================================================
+2026-04-20 14:15:36,594 - INFO - setup_logging:116 - SISTEMA BALGRES INICIADO
+2026-04-20 14:15:36,595 - INFO - setup_logging:117 - Base de datos: C:\Users\RafaelO\papeletas_seleccion\modules\data\produccion_balgres.db
+2026-04-20 15:28:51,614 - INFO - setup_logging:115 - ============================================================
+2026-04-20 15:28:51,615 - INFO - setup_logging:116 - SISTEMA BALGRES INICIADO
+2026-04-20 15:28:51,617 - INFO - setup_logging:117 - Base de datos: C:\Users\RafaelO\papeletas_seleccion\modules\data\produccion_balgres.db
+2026-04-20 15:30:25,780 - INFO - setup_logging:115 - ============================================================
+2026-04-20 15:30:25,780 - INFO - setup_logging:116 - SISTEMA BALGRES INICIADO
+2026-04-20 15:30:25,781 - INFO - setup_logging:117 - Base de datos: C:\Users\RafaelO\papeletas_seleccion\modules\data\produccion_balgres.db
+2026-04-20 15:36:02,795 - INFO - setup_logging:115 - ============================================================
+2026-04-20 15:36:02,795 - INFO - setup_logging:116 - SISTEMA BALGRES INICIADO
+2026-04-20 15:36:02,799 - INFO - setup_logging:117 - Base de datos: C:\Users\RafaelO\papeletas_seleccion\modules\data\produccion_balgres.db
+2026-04-20 16:04:17,431 - INFO - setup_logging:115 - ============================================================
+2026-04-20 16:04:17,432 - INFO - setup_logging:116 - SISTEMA BALGRES INICIADO
+2026-04-20 16:04:17,434 - INFO - setup_logging:117 - Base de datos: C:\Users\RafaelO\papeletas_seleccion\modules\data\produccion_balgres.db
+2026-04-20 16:05:16,440 - INFO - setup_logging:115 - ============================================================
+2026-04-20 16:05:16,441 - INFO - setup_logging:116 - SISTEMA BALGRES INICIADO
+2026-04-20 16:05:16,445 - INFO - setup_logging:117 - Base de datos: C:\Users\RafaelO\papeletas_seleccion\modules\data\produccion_balgres.db

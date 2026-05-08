@@ -1,0 +1,40 @@
+2026-04-09 09:11:03 - INFO - configurar_logging:37 - ============================================================
+2026-04-09 09:11:03 - INFO - configurar_logging:38 - SISTEMA BALGRES INICIADO
+2026-04-09 09:11:03 - INFO - inicializar_db:102 - Base de datos inicializada
+2026-04-09 09:11:04 - INFO - __init__:298 - Interfaz iniciada
+2026-04-09 09:11:22 - INFO - generar_etiqueta_completa:144 - Fuente CODE3X registrada
+2026-04-09 09:11:22 - INFO - generar_etiqueta_completa:280 - PDF guardado: pdf_historial\etiqueta_Ceramica_Blanca_20260409_091122.pdf
+2026-04-09 09:11:22 - INFO - guardar_historial:127 - Historial guardado
+2026-04-09 11:38:49 - INFO - configurar_logging:37 - ============================================================
+2026-04-09 11:38:49 - INFO - configurar_logging:38 - SISTEMA BALGRES INICIADO
+2026-04-09 11:38:49 - INFO - inicializar_db:96 - Columna formato agregada
+2026-04-09 11:38:49 - INFO - inicializar_db:96 - Columna seleccionadora agregada
+2026-04-09 11:38:49 - INFO - inicializar_db:96 - Columna turno agregada
+2026-04-09 11:38:49 - INFO - inicializar_db:96 - Columna empaletador agregada
+2026-04-09 11:38:49 - INFO - inicializar_db:96 - Columna supervisor agregada
+2026-04-09 11:38:49 - INFO - inicializar_db:109 - Base de datos inicializada
+2026-04-09 11:41:56 - INFO - configurar_logging:37 - ============================================================
+2026-04-09 11:41:56 - INFO - configurar_logging:38 - SISTEMA BALGRES INICIADO
+2026-04-09 11:41:56 - INFO - inicializar_db:109 - Base de datos inicializada
+2026-04-09 11:43:04 - INFO - configurar_logging:37 - ============================================================
+2026-04-09 11:43:04 - INFO - configurar_logging:38 - SISTEMA BALGRES INICIADO
+2026-04-09 11:43:07 - INFO - inicializar_db:106 - Productos de ejemplo insertados
+2026-04-09 11:43:07 - INFO - inicializar_db:109 - Base de datos inicializada
+2026-04-09 11:43:08 - INFO - __init__:411 - Interfaz iniciada
+2026-04-09 11:43:27 - INFO - generar_etiqueta_completa:164 - Fuente CODE3X registrada
+2026-04-09 11:43:27 - INFO - generar_etiqueta_completa:393 - PDF guardado: pdf_historial\etiqueta_GENEOVA_ROSA_20260409_114327.pdf
+2026-04-09 11:43:27 - INFO - guardar_historial:146 - Historial guardado
+2026-04-09 11:50:21 - INFO - configurar_logging:38 - ============================================================
+2026-04-09 11:50:21 - INFO - configurar_logging:39 - SISTEMA BALGRES INICIADO
+2026-04-09 11:50:21 - INFO - inicializar_db:118 - Base de datos inicializada
+2026-04-09 11:50:22 - INFO - __init__:438 - Interfaz iniciada
+2026-04-09 11:50:38 - INFO - generar_etiqueta_completa:177 - Fuente CODE3X registrada
+2026-04-09 11:50:38 - INFO - generar_etiqueta_completa:420 - PDF guardado: pdf_historial\etiqueta_GENEOVA_BLANCA_20260409_115038.pdf
+2026-04-09 11:50:38 - INFO - guardar_historial:159 - Historial guardado
+2026-04-09 11:56:48 - INFO - configurar_logging:37 - ============================================================
+2026-04-09 11:56:48 - INFO - configurar_logging:38 - SISTEMA BALGRES INICIADO
+2026-04-09 11:56:48 - INFO - inicializar_db:116 - Base de datos inicializada
+2026-04-09 11:56:49 - INFO - __init__:453 - Interfaz iniciada
+2026-04-09 11:56:59 - INFO - generar_etiqueta_completa:175 - Fuente CODE3X registrada
+2026-04-09 11:56:59 - INFO - generar_etiqueta_completa:435 - PDF guardado: pdf_historial\etiqueta_GENEOVA_BLANCA_20260409_115659.pdf
+2026-04-09 11:56:59 - INFO - guardar_historial:157 - Historial guardado

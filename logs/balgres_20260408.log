@@ -1,0 +1,367 @@
+2026-04-08 12:20:53 - INFO - configurar_logging:62 - ============================================================
+2026-04-08 12:20:53 - INFO - configurar_logging:63 - SISTEMA BALGRES INICIADO
+2026-04-08 12:20:53 - INFO - configurar_logging:64 - Versión: 1.0 - Python 3.4.4 (v3.4.4:737efcadf5a6, Dec 20 2015, 19:28:18) [MSC v.1600 32 bit (Intel)]
+2026-04-08 12:20:53 - INFO - configurar_logging:65 - Sistema Operativo: win32
+2026-04-08 12:20:53 - INFO - configurar_logging:66 - ============================================================
+2026-04-08 12:20:53 - INFO - <module>:790 - === INICIO DEL SISTEMA ===
+2026-04-08 12:20:53 - DEBUG - inicializar_db:94 - Inicializando base de datos...
+2026-04-08 12:20:53 - INFO - inicializar_db:154 - Base de datos inicializada correctamente
+2026-04-08 12:20:53 - INFO - __init__:429 - Inicializando interfaz gráfica...
+2026-04-08 12:20:53 - CRITICAL - <module>:803 - ERROR FATAL: character U+1f3ed is above the range (U+0000-U+FFFF) allowed by Tcl
+2026-04-08 12:20:53 - CRITICAL - <module>:804 - Traceback (most recent call last):
+  File "etiquetas_balgres.py", line 797, in <module>
+    app = AppBalgres(root)
+  File "etiquetas_balgres.py", line 446, in __init__
+    self.crear_interfaz()
+  File "etiquetas_balgres.py", line 460, in crear_interfaz
+    fg=self.colores['texto_principal']
+  File "C:\Python34\lib\tkinter\__init__.py", line 2609, in __init__
+    Widget.__init__(self, master, 'label', cnf, kw)
+  File "C:\Python34\lib\tkinter\__init__.py", line 2127, in __init__
+    (widgetName, self._w) + extra + self._options(cnf))
+_tkinter.TclError: character U+1f3ed is above the range (U+0000-U+FFFF) allowed by Tcl
+
+2026-04-08 12:24:13 - INFO - configurar_logging:62 - ============================================================
+2026-04-08 12:24:13 - INFO - configurar_logging:63 - SISTEMA BALGRES INICIADO
+2026-04-08 12:24:13 - INFO - configurar_logging:64 - Version: 1.0 - Python 3.4.4 (v3.4.4:737efcadf5a6, Dec 20 2015, 19:28:18) [MSC v.1600 32 bit (Intel)]
+2026-04-08 12:24:13 - INFO - configurar_logging:65 - Sistema Operativo: win32
+2026-04-08 12:24:13 - INFO - configurar_logging:66 - ============================================================
+2026-04-08 12:24:13 - INFO - <module>:789 - === INICIO DEL SISTEMA ===
+2026-04-08 12:24:13 - DEBUG - inicializar_db:94 - Inicializando base de datos...
+2026-04-08 12:24:13 - INFO - inicializar_db:154 - Base de datos inicializada correctamente
+2026-04-08 12:24:13 - INFO - __init__:429 - Inicializando interfaz grafica...
+2026-04-08 12:24:13 - DEBUG - cargar_productos:197 - Cargando productos...
+2026-04-08 12:24:13 - DEBUG - cargar_productos:202 - Productos cargados: 5
+2026-04-08 12:24:13 - DEBUG - cargar_productos:197 - Cargando productos...
+2026-04-08 12:24:13 - DEBUG - cargar_productos:202 - Productos cargados: 5
+2026-04-08 12:24:13 - DEBUG - cargar_tonos:225 - Tonos cargados para Baldosa Rectificada: ['T1', 'T2']
+2026-04-08 12:24:13 - DEBUG - cargar_calidades:248 - Calidades cargadas para Baldosa Rectificada: ['Primera', 'Segunda', 'Industrial']
+2026-04-08 12:24:13 - DEBUG - actualizar_tonos_calidades:646 - Actualizado: Baldosa Rectificada | Tonos: ['T1', 'T2'] | Calidades: ['Primera', 'Segunda', 'Industrial']
+2026-04-08 12:24:13 - DEBUG - limpiar_pdfs_viejos:404 - Limpiando PDFs viejos...
+2026-04-08 12:24:13 - INFO - __init__:449 - Interfaz iniciada correctamente
+2026-04-08 12:24:13 - INFO - <module>:798 - Sistema listo para usar
+2026-04-08 12:24:18 - DEBUG - cargar_tonos:225 - Tonos cargados para Cerámica Blanca: ['T1', 'T2', 'T3']
+2026-04-08 12:24:18 - DEBUG - cargar_calidades:248 - Calidades cargadas para Cerámica Blanca: ['Primera', 'Segunda']
+2026-04-08 12:24:18 - DEBUG - actualizar_tonos_calidades:646 - Actualizado: Cerámica Blanca | Tonos: ['T1', 'T2', 'T3'] | Calidades: ['Primera', 'Segunda']
+2026-04-08 12:24:23 - INFO - imprimir:676 - === NUEVA IMPRESION ===
+2026-04-08 12:24:23 - INFO - imprimir:678 - Producto: Cerámica Blanca | Tono: T2 | Calidad: Segunda | Cantidad: 1
+2026-04-08 12:24:23 - INFO - guardar_historial:266 - Guardando en historial: Cerámica Blanca - T2 - Segunda - 1 paletas
+2026-04-08 12:24:23 - ERROR - guardar_historial:284 - Error al guardar historial: table historial has no column named impreso
+2026-04-08 12:24:23 - ERROR - guardar_historial:285 - Traceback (most recent call last):
+  File "etiquetas_balgres.py", line 278, in guardar_historial
+    datetime.now().strftime("%Y-%m-%d %H:%M:%S") if impreso else None
+sqlite3.OperationalError: table historial has no column named impreso
+
+2026-04-08 12:24:23 - ERROR - imprimir:722 - ERROR CRITICO: No module named 'reportlab'
+2026-04-08 12:24:23 - ERROR - imprimir:723 - Traceback (most recent call last):
+  File "etiquetas_balgres.py", line 691, in imprimir
+    pdf_file = generar_etiqueta_pdf(producto, tono, calidad, cantidad)
+  File "etiquetas_balgres.py", line 298, in generar_etiqueta_pdf
+    from reportlab.lib.pagesizes import A4
+ImportError: No module named 'reportlab'
+
+2026-04-08 12:24:27 - INFO - ver_logs:778 - Carpeta de logs abierta
+2026-04-08 12:29:01 - INFO - configurar_logging:62 - ============================================================
+2026-04-08 12:29:01 - INFO - configurar_logging:63 - SISTEMA BALGRES INICIADO
+2026-04-08 12:29:01 - INFO - configurar_logging:64 - Version: 1.0 - Python 3.4.4 (v3.4.4:737efcadf5a6, Dec 20 2015, 19:28:18) [MSC v.1600 32 bit (Intel)]
+2026-04-08 12:29:01 - INFO - configurar_logging:65 - Sistema Operativo: win32
+2026-04-08 12:29:01 - INFO - configurar_logging:66 - ============================================================
+2026-04-08 12:29:01 - INFO - <module>:789 - === INICIO DEL SISTEMA ===
+2026-04-08 12:29:01 - DEBUG - inicializar_db:94 - Inicializando base de datos...
+2026-04-08 12:29:01 - INFO - inicializar_db:154 - Base de datos inicializada correctamente
+2026-04-08 12:29:01 - INFO - __init__:429 - Inicializando interfaz grafica...
+2026-04-08 12:29:01 - DEBUG - cargar_productos:197 - Cargando productos...
+2026-04-08 12:29:01 - DEBUG - cargar_productos:202 - Productos cargados: 5
+2026-04-08 12:29:01 - DEBUG - cargar_productos:197 - Cargando productos...
+2026-04-08 12:29:01 - DEBUG - cargar_productos:202 - Productos cargados: 5
+2026-04-08 12:29:01 - DEBUG - cargar_tonos:225 - Tonos cargados para Baldosa Rectificada: ['T1', 'T2']
+2026-04-08 12:29:01 - DEBUG - cargar_calidades:248 - Calidades cargadas para Baldosa Rectificada: ['Primera', 'Segunda', 'Industrial']
+2026-04-08 12:29:01 - DEBUG - actualizar_tonos_calidades:646 - Actualizado: Baldosa Rectificada | Tonos: ['T1', 'T2'] | Calidades: ['Primera', 'Segunda', 'Industrial']
+2026-04-08 12:29:01 - DEBUG - limpiar_pdfs_viejos:404 - Limpiando PDFs viejos...
+2026-04-08 12:29:01 - INFO - __init__:449 - Interfaz iniciada correctamente
+2026-04-08 12:29:01 - INFO - <module>:798 - Sistema listo para usar
+2026-04-08 12:29:05 - INFO - imprimir:676 - === NUEVA IMPRESION ===
+2026-04-08 12:29:05 - INFO - imprimir:678 - Producto: Baldosa Rectificada | Tono: T1 | Calidad: Primera | Cantidad: 1
+2026-04-08 12:29:05 - INFO - guardar_historial:266 - Guardando en historial: Baldosa Rectificada - T1 - Primera - 1 paletas
+2026-04-08 12:29:05 - ERROR - guardar_historial:284 - Error al guardar historial: table historial has no column named impreso
+2026-04-08 12:29:05 - ERROR - guardar_historial:285 - Traceback (most recent call last):
+  File "etiquetas_balgres.py", line 278, in guardar_historial
+    datetime.now().strftime("%Y-%m-%d %H:%M:%S") if impreso else None
+sqlite3.OperationalError: table historial has no column named impreso
+
+2026-04-08 12:29:05 - INFO - generar_etiqueta_pdf:303 - Generando PDF para etiqueta...
+2026-04-08 12:29:05 - INFO - generar_etiqueta_pdf:367 - PDF generado: etiquetas_temp\etiqueta_20260408_122905_188.pdf
+2026-04-08 12:29:05 - INFO - imprimir_pdf:381 - Intento 1 de 3 - Imprimiendo: etiquetas_temp\etiqueta_20260408_122905_188.pdf
+2026-04-08 12:29:05 - WARNING - imprimir_pdf:393 - Error en intento 1: [WinError 1155] No hay ninguna aplicación asociada con el archivo especificado para esta operación: 'etiquetas_temp\\etiqueta_20260408_122905_188.pdf'
+2026-04-08 12:29:05 - INFO - imprimir_pdf:381 - Intento 2 de 3 - Imprimiendo: etiquetas_temp\etiqueta_20260408_122905_188.pdf
+2026-04-08 12:29:05 - WARNING - imprimir_pdf:393 - Error en intento 2: [WinError 1155] No hay ninguna aplicación asociada con el archivo especificado para esta operación: 'etiquetas_temp\\etiqueta_20260408_122905_188.pdf'
+2026-04-08 12:29:05 - INFO - imprimir_pdf:381 - Intento 3 de 3 - Imprimiendo: etiquetas_temp\etiqueta_20260408_122905_188.pdf
+2026-04-08 12:29:05 - WARNING - imprimir_pdf:393 - Error en intento 3: [WinError 1155] No hay ninguna aplicación asociada con el archivo especificado para esta operación: 'etiquetas_temp\\etiqueta_20260408_122905_188.pdf'
+2026-04-08 12:29:05 - ERROR - imprimir_pdf:395 - Fallo despues de 3 intentos
+2026-04-08 12:29:05 - ERROR - imprimir:717 - FALLO EN IMPRESION - ID: None - Error: [WinError 1155] No hay ninguna aplicación asociada con el archivo especificado para esta operación: 'etiquetas_temp\\etiqueta_20260408_122905_188.pdf'
+2026-04-08 14:13:59 - INFO - configurar_logging:62 - ============================================================
+2026-04-08 14:13:59 - INFO - configurar_logging:63 - SISTEMA BALGRES INICIADO
+2026-04-08 14:13:59 - INFO - configurar_logging:64 - Version: 1.0 - Python 3.4.4 (v3.4.4:737efcadf5a6, Dec 20 2015, 19:28:18) [MSC v.1600 32 bit (Intel)]
+2026-04-08 14:13:59 - INFO - configurar_logging:65 - Sistema Operativo: win32
+2026-04-08 14:13:59 - INFO - configurar_logging:66 - ============================================================
+2026-04-08 14:13:59 - INFO - <module>:789 - === INICIO DEL SISTEMA ===
+2026-04-08 14:13:59 - DEBUG - inicializar_db:94 - Inicializando base de datos...
+2026-04-08 14:13:59 - INFO - inicializar_db:154 - Base de datos inicializada correctamente
+2026-04-08 14:13:59 - INFO - __init__:429 - Inicializando interfaz grafica...
+2026-04-08 14:13:59 - DEBUG - cargar_productos:197 - Cargando productos...
+2026-04-08 14:13:59 - DEBUG - cargar_productos:202 - Productos cargados: 5
+2026-04-08 14:13:59 - DEBUG - cargar_productos:197 - Cargando productos...
+2026-04-08 14:13:59 - DEBUG - cargar_productos:202 - Productos cargados: 5
+2026-04-08 14:13:59 - DEBUG - cargar_tonos:225 - Tonos cargados para Baldosa Rectificada: ['T1', 'T2']
+2026-04-08 14:13:59 - DEBUG - cargar_calidades:248 - Calidades cargadas para Baldosa Rectificada: ['Primera', 'Segunda', 'Industrial']
+2026-04-08 14:13:59 - DEBUG - actualizar_tonos_calidades:646 - Actualizado: Baldosa Rectificada | Tonos: ['T1', 'T2'] | Calidades: ['Primera', 'Segunda', 'Industrial']
+2026-04-08 14:13:59 - DEBUG - limpiar_pdfs_viejos:404 - Limpiando PDFs viejos...
+2026-04-08 14:13:59 - INFO - limpiar_pdfs_viejos:415 - Eliminados 1 PDFs viejos
+2026-04-08 14:13:59 - INFO - __init__:449 - Interfaz iniciada correctamente
+2026-04-08 14:13:59 - INFO - <module>:798 - Sistema listo para usar
+2026-04-08 14:14:02 - INFO - imprimir:676 - === NUEVA IMPRESION ===
+2026-04-08 14:14:02 - INFO - imprimir:678 - Producto: Baldosa Rectificada | Tono: T1 | Calidad: Primera | Cantidad: 1
+2026-04-08 14:14:02 - INFO - guardar_historial:266 - Guardando en historial: Baldosa Rectificada - T1 - Primera - 1 paletas
+2026-04-08 14:14:02 - INFO - guardar_historial:281 - Historial guardado correctamente. ID: 4
+2026-04-08 14:14:02 - INFO - generar_etiqueta_pdf:303 - Generando PDF para etiqueta...
+2026-04-08 14:14:02 - INFO - generar_etiqueta_pdf:367 - PDF generado: etiquetas_temp\etiqueta_20260408_141402_706.pdf
+2026-04-08 14:14:02 - INFO - imprimir_pdf:381 - Intento 1 de 3 - Imprimiendo: etiquetas_temp\etiqueta_20260408_141402_706.pdf
+2026-04-08 14:14:02 - WARNING - imprimir_pdf:393 - Error en intento 1: [WinError 1155] No hay ninguna aplicación asociada con el archivo especificado para esta operación: 'etiquetas_temp\\etiqueta_20260408_141402_706.pdf'
+2026-04-08 14:14:02 - INFO - imprimir_pdf:381 - Intento 2 de 3 - Imprimiendo: etiquetas_temp\etiqueta_20260408_141402_706.pdf
+2026-04-08 14:14:02 - WARNING - imprimir_pdf:393 - Error en intento 2: [WinError 1155] No hay ninguna aplicación asociada con el archivo especificado para esta operación: 'etiquetas_temp\\etiqueta_20260408_141402_706.pdf'
+2026-04-08 14:14:02 - INFO - imprimir_pdf:381 - Intento 3 de 3 - Imprimiendo: etiquetas_temp\etiqueta_20260408_141402_706.pdf
+2026-04-08 14:14:02 - WARNING - imprimir_pdf:393 - Error en intento 3: [WinError 1155] No hay ninguna aplicación asociada con el archivo especificado para esta operación: 'etiquetas_temp\\etiqueta_20260408_141402_706.pdf'
+2026-04-08 14:14:02 - ERROR - imprimir_pdf:395 - Fallo despues de 3 intentos
+2026-04-08 14:14:02 - ERROR - imprimir:717 - FALLO EN IMPRESION - ID: 4 - Error: [WinError 1155] No hay ninguna aplicación asociada con el archivo especificado para esta operación: 'etiquetas_temp\\etiqueta_20260408_141402_706.pdf'
+2026-04-08 14:16:56 - INFO - configurar_logging:63 - ============================================================
+2026-04-08 14:16:56 - INFO - configurar_logging:64 - SISTEMA BALGRES INICIADO
+2026-04-08 14:16:56 - INFO - configurar_logging:65 - Version: 1.0 - Python 3.4.4 (v3.4.4:737efcadf5a6, Dec 20 2015, 19:28:18) [MSC v.1600 32 bit (Intel)]
+2026-04-08 14:16:56 - INFO - configurar_logging:66 - Sistema Operativo: win32
+2026-04-08 14:16:56 - INFO - configurar_logging:67 - ============================================================
+2026-04-08 14:16:56 - INFO - <module>:802 - === INICIO DEL SISTEMA ===
+2026-04-08 14:16:56 - DEBUG - inicializar_db:95 - Inicializando base de datos...
+2026-04-08 14:16:56 - INFO - inicializar_db:155 - Base de datos inicializada correctamente
+2026-04-08 14:16:56 - INFO - __init__:442 - Inicializando interfaz grafica...
+2026-04-08 14:16:56 - DEBUG - cargar_productos:198 - Cargando productos...
+2026-04-08 14:16:56 - DEBUG - cargar_productos:203 - Productos cargados: 5
+2026-04-08 14:16:56 - DEBUG - cargar_productos:198 - Cargando productos...
+2026-04-08 14:16:56 - DEBUG - cargar_productos:203 - Productos cargados: 5
+2026-04-08 14:16:56 - DEBUG - cargar_tonos:226 - Tonos cargados para Baldosa Rectificada: ['T1', 'T2']
+2026-04-08 14:16:56 - DEBUG - cargar_calidades:249 - Calidades cargadas para Baldosa Rectificada: ['Primera', 'Segunda', 'Industrial']
+2026-04-08 14:16:56 - DEBUG - actualizar_tonos_calidades:659 - Actualizado: Baldosa Rectificada | Tonos: ['T1', 'T2'] | Calidades: ['Primera', 'Segunda', 'Industrial']
+2026-04-08 14:16:56 - DEBUG - limpiar_pdfs_viejos:417 - Limpiando PDFs viejos...
+2026-04-08 14:16:56 - INFO - __init__:462 - Interfaz iniciada correctamente
+2026-04-08 14:16:56 - INFO - <module>:811 - Sistema listo para usar
+2026-04-08 14:16:58 - INFO - imprimir:689 - === NUEVA IMPRESION ===
+2026-04-08 14:16:58 - INFO - imprimir:691 - Producto: Baldosa Rectificada | Tono: T1 | Calidad: Primera | Cantidad: 1
+2026-04-08 14:16:58 - INFO - guardar_historial:267 - Guardando en historial: Baldosa Rectificada - T1 - Primera - 1 paletas
+2026-04-08 14:16:58 - INFO - guardar_historial:282 - Historial guardado correctamente. ID: 5
+2026-04-08 14:16:58 - INFO - generar_etiqueta_pdf:304 - Generando PDF para etiqueta...
+2026-04-08 14:16:58 - INFO - generar_etiqueta_pdf:368 - PDF generado: etiquetas_temp\etiqueta_20260408_141658_405.pdf
+2026-04-08 14:16:58 - INFO - imprimir_pdf:386 - Intento 1 de 3 - Imprimiendo: etiquetas_temp\etiqueta_20260408_141658_405.pdf
+2026-04-08 14:16:58 - INFO - imprimir_pdf:391 - Usando SumatraPDF: SumatraPDF.exe
+2026-04-08 14:16:58 - WARNING - imprimir_pdf:405 - Error en intento 1: 'module' object has no attribute 'run'
+2026-04-08 14:16:58 - INFO - imprimir_pdf:386 - Intento 2 de 3 - Imprimiendo: etiquetas_temp\etiqueta_20260408_141658_405.pdf
+2026-04-08 14:16:58 - INFO - imprimir_pdf:391 - Usando SumatraPDF: SumatraPDF.exe
+2026-04-08 14:16:58 - WARNING - imprimir_pdf:405 - Error en intento 2: 'module' object has no attribute 'run'
+2026-04-08 14:16:58 - INFO - imprimir_pdf:386 - Intento 3 de 3 - Imprimiendo: etiquetas_temp\etiqueta_20260408_141658_405.pdf
+2026-04-08 14:16:58 - INFO - imprimir_pdf:391 - Usando SumatraPDF: SumatraPDF.exe
+2026-04-08 14:16:58 - WARNING - imprimir_pdf:405 - Error en intento 3: 'module' object has no attribute 'run'
+2026-04-08 14:16:58 - ERROR - imprimir_pdf:408 - Fallo despues de 3 intentos
+2026-04-08 14:16:58 - ERROR - imprimir:730 - FALLO EN IMPRESION - ID: 5 - Error: 'module' object has no attribute 'run'
+2026-04-08 14:17:45 - INFO - configurar_logging:63 - ============================================================
+2026-04-08 14:17:45 - INFO - configurar_logging:64 - SISTEMA BALGRES INICIADO
+2026-04-08 14:17:45 - INFO - configurar_logging:65 - Version: 1.0 - Python 3.4.4 (v3.4.4:737efcadf5a6, Dec 20 2015, 19:28:18) [MSC v.1600 32 bit (Intel)]
+2026-04-08 14:17:45 - INFO - configurar_logging:66 - Sistema Operativo: win32
+2026-04-08 14:17:45 - INFO - configurar_logging:67 - ============================================================
+2026-04-08 14:17:45 - INFO - <module>:806 - === INICIO DEL SISTEMA ===
+2026-04-08 14:17:45 - DEBUG - inicializar_db:95 - Inicializando base de datos...
+2026-04-08 14:17:45 - INFO - inicializar_db:155 - Base de datos inicializada correctamente
+2026-04-08 14:17:45 - INFO - __init__:446 - Inicializando interfaz grafica...
+2026-04-08 14:17:45 - DEBUG - cargar_productos:198 - Cargando productos...
+2026-04-08 14:17:45 - DEBUG - cargar_productos:203 - Productos cargados: 5
+2026-04-08 14:17:45 - DEBUG - cargar_productos:198 - Cargando productos...
+2026-04-08 14:17:45 - DEBUG - cargar_productos:203 - Productos cargados: 5
+2026-04-08 14:17:45 - DEBUG - cargar_tonos:226 - Tonos cargados para Baldosa Rectificada: ['T1', 'T2']
+2026-04-08 14:17:45 - DEBUG - cargar_calidades:249 - Calidades cargadas para Baldosa Rectificada: ['Primera', 'Segunda', 'Industrial']
+2026-04-08 14:17:45 - DEBUG - actualizar_tonos_calidades:663 - Actualizado: Baldosa Rectificada | Tonos: ['T1', 'T2'] | Calidades: ['Primera', 'Segunda', 'Industrial']
+2026-04-08 14:17:45 - DEBUG - limpiar_pdfs_viejos:421 - Limpiando PDFs viejos...
+2026-04-08 14:17:45 - INFO - __init__:466 - Interfaz iniciada correctamente
+2026-04-08 14:17:45 - INFO - <module>:815 - Sistema listo para usar
+2026-04-08 14:17:47 - INFO - imprimir:693 - === NUEVA IMPRESION ===
+2026-04-08 14:17:47 - INFO - imprimir:695 - Producto: Baldosa Rectificada | Tono: T1 | Calidad: Primera | Cantidad: 1
+2026-04-08 14:17:47 - INFO - guardar_historial:267 - Guardando en historial: Baldosa Rectificada - T1 - Primera - 1 paletas
+2026-04-08 14:17:47 - INFO - guardar_historial:282 - Historial guardado correctamente. ID: 6
+2026-04-08 14:17:47 - INFO - generar_etiqueta_pdf:304 - Generando PDF para etiqueta...
+2026-04-08 14:17:47 - INFO - generar_etiqueta_pdf:368 - PDF generado: etiquetas_temp\etiqueta_20260408_141747_383.pdf
+2026-04-08 14:17:47 - INFO - imprimir_pdf:387 - Intento 1 de 3 - Imprimiendo: etiquetas_temp\etiqueta_20260408_141747_383.pdf
+2026-04-08 14:17:47 - INFO - imprimir_pdf:392 - Usando SumatraPDF: SumatraPDF.exe
+2026-04-08 14:19:27 - INFO - configurar_logging:63 - ============================================================
+2026-04-08 14:19:27 - INFO - configurar_logging:64 - SISTEMA BALGRES INICIADO
+2026-04-08 14:19:27 - INFO - configurar_logging:65 - Version: 1.0 - Python 3.4.4 (v3.4.4:737efcadf5a6, Dec 20 2015, 19:28:18) [MSC v.1600 32 bit (Intel)]
+2026-04-08 14:19:27 - INFO - configurar_logging:66 - Sistema Operativo: win32
+2026-04-08 14:19:27 - INFO - configurar_logging:67 - ============================================================
+2026-04-08 14:19:27 - INFO - <module>:806 - === INICIO DEL SISTEMA ===
+2026-04-08 14:19:27 - DEBUG - inicializar_db:95 - Inicializando base de datos...
+2026-04-08 14:19:27 - INFO - inicializar_db:155 - Base de datos inicializada correctamente
+2026-04-08 14:19:27 - INFO - __init__:446 - Inicializando interfaz grafica...
+2026-04-08 14:19:28 - DEBUG - cargar_productos:198 - Cargando productos...
+2026-04-08 14:19:28 - DEBUG - cargar_productos:203 - Productos cargados: 5
+2026-04-08 14:19:28 - DEBUG - cargar_productos:198 - Cargando productos...
+2026-04-08 14:19:28 - DEBUG - cargar_productos:203 - Productos cargados: 5
+2026-04-08 14:19:28 - DEBUG - cargar_tonos:226 - Tonos cargados para Baldosa Rectificada: ['T1', 'T2']
+2026-04-08 14:19:28 - DEBUG - cargar_calidades:249 - Calidades cargadas para Baldosa Rectificada: ['Primera', 'Segunda', 'Industrial']
+2026-04-08 14:19:28 - DEBUG - actualizar_tonos_calidades:663 - Actualizado: Baldosa Rectificada | Tonos: ['T1', 'T2'] | Calidades: ['Primera', 'Segunda', 'Industrial']
+2026-04-08 14:19:28 - DEBUG - limpiar_pdfs_viejos:421 - Limpiando PDFs viejos...
+2026-04-08 14:19:28 - INFO - __init__:466 - Interfaz iniciada correctamente
+2026-04-08 14:19:28 - INFO - <module>:815 - Sistema listo para usar
+2026-04-08 14:19:31 - INFO - imprimir:693 - === NUEVA IMPRESION ===
+2026-04-08 14:19:31 - INFO - imprimir:695 - Producto: Baldosa Rectificada | Tono: T1 | Calidad: Primera | Cantidad: 1123
+2026-04-08 14:19:31 - INFO - guardar_historial:267 - Guardando en historial: Baldosa Rectificada - T1 - Primera - 1123 paletas
+2026-04-08 14:19:31 - INFO - guardar_historial:282 - Historial guardado correctamente. ID: 7
+2026-04-08 14:19:32 - INFO - generar_etiqueta_pdf:304 - Generando PDF para etiqueta...
+2026-04-08 14:19:32 - INFO - generar_etiqueta_pdf:368 - PDF generado: etiquetas_temp\etiqueta_20260408_141932_053.pdf
+2026-04-08 14:19:32 - INFO - imprimir_pdf:387 - Intento 1 de 3 - Imprimiendo: etiquetas_temp\etiqueta_20260408_141932_053.pdf
+2026-04-08 14:19:32 - INFO - imprimir_pdf:392 - Usando SumatraPDF: SumatraPDF.exe
+2026-04-08 14:23:17 - INFO - configurar_logging:63 - ============================================================
+2026-04-08 14:23:17 - INFO - configurar_logging:64 - SISTEMA BALGRES INICIADO
+2026-04-08 14:23:17 - INFO - configurar_logging:65 - Version: 1.0 - Python 3.4.4 (v3.4.4:737efcadf5a6, Dec 20 2015, 19:28:18) [MSC v.1600 32 bit (Intel)]
+2026-04-08 14:23:17 - INFO - configurar_logging:66 - Sistema Operativo: win32
+2026-04-08 14:23:17 - INFO - configurar_logging:67 - ============================================================
+2026-04-08 14:23:17 - INFO - <module>:800 - === INICIO DEL SISTEMA ===
+2026-04-08 14:23:17 - DEBUG - inicializar_db:95 - Inicializando base de datos...
+2026-04-08 14:23:17 - INFO - inicializar_db:155 - Base de datos inicializada correctamente
+2026-04-08 14:23:18 - INFO - __init__:446 - Inicializando interfaz grafica...
+2026-04-08 14:23:18 - DEBUG - cargar_productos:198 - Cargando productos...
+2026-04-08 14:23:18 - DEBUG - cargar_productos:203 - Productos cargados: 5
+2026-04-08 14:23:18 - DEBUG - cargar_productos:198 - Cargando productos...
+2026-04-08 14:23:18 - DEBUG - cargar_productos:203 - Productos cargados: 5
+2026-04-08 14:23:18 - DEBUG - cargar_tonos:226 - Tonos cargados para Baldosa Rectificada: ['T1', 'T2']
+2026-04-08 14:23:18 - DEBUG - cargar_calidades:249 - Calidades cargadas para Baldosa Rectificada: ['Primera', 'Segunda', 'Industrial']
+2026-04-08 14:23:18 - DEBUG - actualizar_tonos_calidades:663 - Actualizado: Baldosa Rectificada | Tonos: ['T1', 'T2'] | Calidades: ['Primera', 'Segunda', 'Industrial']
+2026-04-08 14:23:18 - DEBUG - limpiar_pdfs_viejos:421 - Limpiando PDFs viejos...
+2026-04-08 14:23:18 - INFO - __init__:466 - Interfaz iniciada correctamente
+2026-04-08 14:23:18 - INFO - <module>:809 - Sistema listo para usar
+2026-04-08 14:23:19 - INFO - imprimir:694 - === NUEVA ETIQUETA ===
+2026-04-08 14:23:19 - INFO - imprimir:696 - Producto: Baldosa Rectificada | Tono: T1 | Calidad: Primera | Cantidad: 1
+2026-04-08 14:23:19 - INFO - guardar_historial:267 - Guardando en historial: Baldosa Rectificada - T1 - Primera - 1 paletas
+2026-04-08 14:23:19 - INFO - guardar_historial:282 - Historial guardado correctamente. ID: 8
+2026-04-08 14:23:19 - INFO - generar_etiqueta_pdf:304 - Generando PDF para etiqueta...
+2026-04-08 14:23:19 - INFO - generar_etiqueta_pdf:368 - PDF generado: etiquetas_temp\etiqueta_20260408_142319_873.pdf
+2026-04-08 14:23:19 - DEBUG - actualizar_impresion:755 - Registro 8 marcado como impreso
+2026-04-08 14:23:19 - INFO - imprimir:717 - PDF GENERADO - ID: 8 - Archivo: etiquetas_temp\etiqueta_20260408_142319_873.pdf
+2026-04-08 14:23:30 - WARNING - ver_historial:775 - Intento de acceso fallido al historial
+2026-04-08 14:23:38 - WARNING - ver_historial:775 - Intento de acceso fallido al historial
+2026-04-08 14:23:53 - INFO - ver_historial:772 - Acceso al historial autorizado
+2026-04-08 14:23:53 - ERROR - ver_historial:778 - Error al abrir historial: [WinError 1155] No hay ninguna aplicación asociada con el archivo especificado para esta operación: 'produccion_balgres.db'
+2026-04-08 14:24:02 - INFO - ver_logs:789 - Carpeta de logs abierta
+2026-04-08 15:04:47 - INFO - configurar_logging:63 - ============================================================
+2026-04-08 15:04:47 - INFO - configurar_logging:64 - SISTEMA BALGRES INICIADO
+2026-04-08 15:04:47 - INFO - configurar_logging:65 - Version: 1.0 - Python 3.4.4 (v3.4.4:737efcadf5a6, Dec 20 2015, 19:28:18) [MSC v.1600 32 bit (Intel)]
+2026-04-08 15:04:47 - INFO - configurar_logging:66 - Sistema Operativo: win32
+2026-04-08 15:04:47 - INFO - configurar_logging:67 - ============================================================
+2026-04-08 15:04:47 - INFO - <module>:825 - === INICIO DEL SISTEMA ===
+2026-04-08 15:04:47 - DEBUG - inicializar_db:95 - Inicializando base de datos...
+2026-04-08 15:04:47 - INFO - inicializar_db:155 - Base de datos inicializada correctamente
+2026-04-08 15:04:47 - INFO - __init__:471 - Inicializando interfaz grafica...
+2026-04-08 15:04:47 - DEBUG - cargar_productos:198 - Cargando productos...
+2026-04-08 15:04:47 - DEBUG - cargar_productos:203 - Productos cargados: 5
+2026-04-08 15:04:47 - DEBUG - cargar_productos:198 - Cargando productos...
+2026-04-08 15:04:47 - DEBUG - cargar_productos:203 - Productos cargados: 5
+2026-04-08 15:04:47 - DEBUG - cargar_tonos:226 - Tonos cargados para Baldosa Rectificada: ['T1', 'T2']
+2026-04-08 15:04:47 - DEBUG - cargar_calidades:249 - Calidades cargadas para Baldosa Rectificada: ['Primera', 'Segunda', 'Industrial']
+2026-04-08 15:04:47 - DEBUG - actualizar_tonos_calidades:688 - Actualizado: Baldosa Rectificada | Tonos: ['T1', 'T2'] | Calidades: ['Primera', 'Segunda', 'Industrial']
+2026-04-08 15:04:47 - DEBUG - limpiar_pdfs_viejos:446 - Limpiando PDFs viejos...
+2026-04-08 15:04:47 - INFO - __init__:491 - Interfaz iniciada correctamente
+2026-04-08 15:04:47 - INFO - <module>:834 - Sistema listo para usar
+2026-04-08 15:04:48 - INFO - imprimir:719 - === NUEVA ETIQUETA ===
+2026-04-08 15:04:48 - INFO - imprimir:721 - Producto: Baldosa Rectificada | Tono: T1 | Calidad: Primera | Cantidad: 1
+2026-04-08 15:04:48 - INFO - guardar_historial:267 - Guardando en historial: Baldosa Rectificada - T1 - Primera - 1 paletas
+2026-04-08 15:04:48 - INFO - guardar_historial:282 - Historial guardado correctamente. ID: 9
+2026-04-08 15:04:49 - INFO - generar_etiqueta_pdf:304 - Generando PDF para etiqueta...
+2026-04-08 15:04:49 - ERROR - generar_etiqueta_pdf:330 - Error al generar PDF: name 'self' is not defined
+2026-04-08 15:04:49 - ERROR - generar_etiqueta_pdf:331 - Traceback (most recent call last):
+  File "etiquetas_balgres.py", line 319, in generar_etiqueta_pdf
+    self.dibujar_etiqueta(c, y1, producto, tono, calidad, cantidad)
+NameError: name 'self' is not defined
+
+2026-04-08 15:04:49 - ERROR - imprimir:758 - ERROR CRITICO: name 'self' is not defined
+2026-04-08 15:04:49 - ERROR - imprimir:759 - Traceback (most recent call last):
+  File "etiquetas_balgres.py", line 734, in imprimir
+    pdf_file = generar_etiqueta_pdf(producto, tono, calidad, cantidad)
+  File "etiquetas_balgres.py", line 319, in generar_etiqueta_pdf
+    self.dibujar_etiqueta(c, y1, producto, tono, calidad, cantidad)
+NameError: name 'self' is not defined
+
+2026-04-08 15:05:53 - INFO - configurar_logging:63 - ============================================================
+2026-04-08 15:05:53 - INFO - configurar_logging:64 - SISTEMA BALGRES INICIADO
+2026-04-08 15:05:53 - INFO - configurar_logging:65 - Version: 1.0 - Python 3.4.4 (v3.4.4:737efcadf5a6, Dec 20 2015, 19:28:18) [MSC v.1600 32 bit (Intel)]
+2026-04-08 15:05:53 - INFO - configurar_logging:66 - Sistema Operativo: win32
+2026-04-08 15:05:53 - INFO - configurar_logging:67 - ============================================================
+2026-04-08 15:05:53 - INFO - <module>:866 - === INICIO DEL SISTEMA ===
+2026-04-08 15:05:53 - DEBUG - inicializar_db:95 - Inicializando base de datos...
+2026-04-08 15:05:53 - INFO - inicializar_db:155 - Base de datos inicializada correctamente
+2026-04-08 15:05:53 - INFO - __init__:512 - Inicializando interfaz grafica...
+2026-04-08 15:05:54 - DEBUG - cargar_productos:198 - Cargando productos...
+2026-04-08 15:05:54 - DEBUG - cargar_productos:203 - Productos cargados: 5
+2026-04-08 15:05:54 - DEBUG - cargar_productos:198 - Cargando productos...
+2026-04-08 15:05:54 - DEBUG - cargar_productos:203 - Productos cargados: 5
+2026-04-08 15:05:54 - DEBUG - cargar_tonos:226 - Tonos cargados para Baldosa Rectificada: ['T1', 'T2']
+2026-04-08 15:05:54 - DEBUG - cargar_calidades:249 - Calidades cargadas para Baldosa Rectificada: ['Primera', 'Segunda', 'Industrial']
+2026-04-08 15:05:54 - DEBUG - actualizar_tonos_calidades:729 - Actualizado: Baldosa Rectificada | Tonos: ['T1', 'T2'] | Calidades: ['Primera', 'Segunda', 'Industrial']
+2026-04-08 15:05:54 - DEBUG - limpiar_pdfs_viejos:487 - Limpiando PDFs viejos...
+2026-04-08 15:05:54 - INFO - __init__:532 - Interfaz iniciada correctamente
+2026-04-08 15:05:54 - INFO - <module>:875 - Sistema listo para usar
+2026-04-08 15:05:55 - INFO - imprimir:760 - === NUEVA ETIQUETA ===
+2026-04-08 15:05:55 - INFO - imprimir:762 - Producto: Baldosa Rectificada | Tono: T1 | Calidad: Primera | Cantidad: 1
+2026-04-08 15:05:55 - INFO - guardar_historial:267 - Guardando en historial: Baldosa Rectificada - T1 - Primera - 1 paletas
+2026-04-08 15:05:55 - INFO - guardar_historial:282 - Historial guardado correctamente. ID: 10
+2026-04-08 15:05:55 - INFO - generar_etiqueta_pdf:409 - Generando PDF para etiqueta...
+2026-04-08 15:05:55 - INFO - generar_etiqueta_pdf:435 - PDF generado correctamente: etiquetas_temp\etiqueta_20260408_150555_175.pdf
+2026-04-08 15:05:55 - DEBUG - actualizar_impresion:821 - Registro 10 marcado como impreso
+2026-04-08 15:05:55 - INFO - imprimir:783 - PDF GENERADO - ID: 10 - Archivo: etiquetas_temp\etiqueta_20260408_150555_175.pdf
+2026-04-08 15:30:00 - INFO - configurar_logging:38 - ============================================================
+2026-04-08 15:30:00 - INFO - configurar_logging:39 - SISTEMA BALGRES INICIADO
+2026-04-08 15:30:00 - INFO - <module>:55 - Carpeta creada: pdf_historial
+2026-04-08 15:30:00 - INFO - inicializar_db:96 - Base de datos inicializada
+2026-04-08 15:30:00 - INFO - __init__:281 - Interfaz iniciada
+2026-04-08 15:30:17 - WARNING - generar_etiqueta_completa:140 - No se encontró CODE3X-R.TTF en C:\Windows\Fonts
+2026-04-08 15:30:17 - WARNING - dibujar_una_etiqueta:224 - Error con CODE3X: 'CODE3X', usando texto plano
+2026-04-08 15:30:17 - INFO - dibujar_una_etiqueta:240 - QR generado correctamente
+2026-04-08 15:30:17 - WARNING - dibujar_una_etiqueta:224 - Error con CODE3X: 'CODE3X', usando texto plano
+2026-04-08 15:30:17 - INFO - dibujar_una_etiqueta:240 - QR generado correctamente
+2026-04-08 15:30:17 - INFO - generar_etiqueta_completa:262 - PDF guardado: pdf_historial\etiqueta_Gres_Porcelánico_20260408_153017.pdf
+2026-04-08 15:30:17 - ERROR - generar:366 - Error: table historial has no column named calibre
+2026-04-08 15:33:28 - INFO - configurar_logging:38 - ============================================================
+2026-04-08 15:33:28 - INFO - configurar_logging:39 - SISTEMA BALGRES INICIADO
+2026-04-08 15:33:28 - INFO - inicializar_db:93 - Productos de ejemplo insertados
+2026-04-08 15:33:28 - INFO - inicializar_db:96 - Base de datos inicializada
+2026-04-08 15:33:28 - INFO - __init__:287 - Interfaz iniciada
+2026-04-08 15:33:42 - INFO - generar_etiqueta_completa:141 - Fuente CODE3X registrada desde carpeta local
+2026-04-08 15:33:42 - INFO - dibujar_una_etiqueta:228 - Código de barras generado con CODE3X
+2026-04-08 15:33:42 - INFO - dibujar_una_etiqueta:246 - QR generado correctamente
+2026-04-08 15:33:42 - INFO - dibujar_una_etiqueta:228 - Código de barras generado con CODE3X
+2026-04-08 15:33:42 - INFO - dibujar_una_etiqueta:246 - QR generado correctamente
+2026-04-08 15:33:42 - INFO - generar_etiqueta_completa:268 - PDF guardado: pdf_historial\etiqueta_Ceramica_Blanca_20260408_153342.pdf
+2026-04-08 15:33:42 - INFO - guardar_historial:121 - Historial guardado
+2026-04-08 15:38:07 - INFO - configurar_logging:37 - ============================================================
+2026-04-08 15:38:07 - INFO - configurar_logging:38 - SISTEMA BALGRES INICIADO
+2026-04-08 15:38:07 - INFO - inicializar_db:103 - Base de datos inicializada
+2026-04-08 15:38:07 - INFO - __init__:291 - Interfaz iniciada
+2026-04-08 15:38:24 - INFO - generar_etiqueta_completa:145 - Fuente CODE3X registrada
+2026-04-08 15:38:25 - INFO - generar_etiqueta_completa:272 - PDF guardado: pdf_historial\etiqueta_Ceramica_Blanca_20260408_153825.pdf
+2026-04-08 15:38:25 - INFO - guardar_historial:128 - Historial guardado
+2026-04-08 15:44:55 - INFO - configurar_logging:38 - ============================================================
+2026-04-08 15:44:55 - INFO - configurar_logging:39 - SISTEMA BALGRES INICIADO
+2026-04-08 15:44:55 - INFO - inicializar_db:105 - Base de datos inicializada
+2026-04-08 15:44:55 - INFO - __init__:320 - Interfaz iniciada
+2026-04-08 15:45:08 - INFO - generar_etiqueta_completa:147 - Fuente CODE3X registrada desde carpeta local
+2026-04-08 15:45:09 - INFO - generar_etiqueta_completa:301 - PDF guardado: pdf_historial\etiqueta_Ceramica_Blanca_20260408_154508.pdf
+2026-04-08 15:45:09 - INFO - guardar_historial:130 - Historial guardado
+2026-04-08 16:57:48 - INFO - configurar_logging:37 - ============================================================
+2026-04-08 16:57:48 - INFO - configurar_logging:38 - SISTEMA BALGRES INICIADO
+2026-04-08 16:57:48 - INFO - inicializar_db:102 - Base de datos inicializada
+2026-04-08 16:57:49 - INFO - __init__:298 - Interfaz iniciada
+2026-04-08 16:58:01 - INFO - generar_etiqueta_completa:144 - Fuente CODE3X registrada
+2026-04-08 16:58:01 - INFO - generar_etiqueta_completa:280 - PDF guardado: pdf_historial\etiqueta_Ceramica_Blanca_20260408_165801.pdf
+2026-04-08 16:58:01 - INFO - guardar_historial:127 - Historial guardado
